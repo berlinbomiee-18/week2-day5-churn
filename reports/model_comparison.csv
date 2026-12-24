@@ -1,0 +1,4 @@
+Model,CV ROC-AUC,CV F1
+Logistic Regression,0.836,0.507
+Random Forest,0.804,0.497
+XGBoost,0.795,0.505
